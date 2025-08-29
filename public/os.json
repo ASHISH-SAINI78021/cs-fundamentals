@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is a process and process table?",
+    "answer": "A process is an instance of a program in execution. For example, a Web Browser is a process, and a shell (or command prompt) is a process. The operating system is responsible for managing all the processes that are running on a computer and allocates each process a certain amount of time to use the processor. In addition, the operating system also allocates various other resources that processes will need, such as computer memory or disks. To keep track of the state of all the processes, the operating system maintains a table known as the process table. Inside this table, every process is listed along with the resources the process is using and the current state of the process.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the different states of the process?",
+    "answer": "Processes can be in one of three states: running, ready, or waiting. The running state means that the process has all the resources it needs for execution and it has been given permission by the operating system to use the processor. Only one process can be in the running state at any given time. The remaining processes are either in a waiting state (i.e., waiting for some external event to occur such as user input or disk access) or a ready state (i.e., waiting for permission to use the processor). In a real operating system, the waiting and ready states are implemented as queues that hold the processes in these states. For more details you can refer States of a Process in Operating Systems published article.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is a Thread?",
+    "answer": "A thread is a single sequence stream within a process. Because threads have some of the properties of processes, they are sometimes called lightweight processes. Threads are a popular way to improve the application through parallelism. For example, in a browser, multiple tabs can be different threads. MS Word uses multiple threads, one thread to format the text, another thread to process inputs, etc.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the differences between process and thread?",
+    "answer": "Process is a program under action and thread is the smallest segment of instructions (segment of a process) that can be handled independently by a scheduler. Threads are lightweight processes that share the same address space including the code section, data section and operating system resources such as the open files and signals. However, each thread has its own program counter (PC), register set and stack space allowing them to the execute independently within the same process context. Unlike processes, threads are not fully independent entities and can communicate and synchronize more efficiently making them suitable for the concurrent and parallel execution in the multi-threaded environment. For more details you can refer Difference between Process and Thread published article.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the benefits of multithreaded programming?",
+    "answer": "Multithreaded programming makes the system more responsive and enables resource sharing. It leads to the use of multiprocess architecture. It is more economical and preferred.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is Thrashing?",
+    "answer": "Thrashing is a situation when the performance of a computer degrades or collapses. Thrashing occurs when a system spends more time processing page faults than executing transactions. While processing page faults is necessary in order to appreciate the benefits of virtual memory, thrashing has a negative effect on the system. As the page fault rate increases, more transactions need processing from the paging device. The queue at the paging device increases, resulting in increased service time for a page fault.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is Buffer?",
+    "answer": "A buffer is a memory area that stores data being transferred between two devices or between a device and an application.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is virtual memory?",
+    "answer": "Virtual memory creates an illusion that each user has one or more contiguous address spaces, each beginning at address zero. The sizes of such virtual address spaces are generally very high. The idea of virtual memory is to use disk space to extend the RAM. Running processes don't need to care whether the memory is from RAM or disk. The illusion of such a large amount of memory is created by subdividing the virtual memory into smaller pieces, which can be loaded into physical memory whenever they are needed by a process.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Explain the main purpose of an operating system?",
+    "answer": "An operating system acts as an intermediary between the user of a computer and computer hardware. The purpose of an operating system is to provide an environment in which a user can execute programs conveniently and efficiently. An operating system is a software that manages computer hardware. The hardware must provide appropriate mechanisms to ensure the correct operation of the computer system and to prevent user programs from interfering with the proper operation of the system.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is demand paging?",
+    "answer": "The process of loading the page into memory on demand (whenever a page fault occurs) is known as demand paging.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is a kernel?",
+    "answer": "A kernel is the central component of an operating system that manages the operations of computers and hardware. It basically manages operations of memory and CPU time. It is a core component of an operating system. Kernel acts as a bridge between applications and data processing performed at the hardware level using inter-process communication and system calls.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the different scheduling algorithms?",
+    "answer": "First-Come, First-Served (FCFS) Scheduling\nShortest-Job-Next (SJN) Scheduling\nPriority Scheduling\nShortest Remaining Time\nRound Robin(RR) Scheduling\nMultiple-Level Queues Scheduling",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Describe the objective of multi-programming?",
+    "answer": "Multi-programming increases CPU utilization by organizing jobs (code and data) so that the CPU always has one to execute. The main objective of multi-programming is to keep multiple jobs in the main memory. If one job gets occupied with IO, the CPU can be assigned to other jobs.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the time-sharing system?",
+    "answer": "Time-sharing is a logical extension of multiprogramming. The CPU performs many tasks by switches that are so frequent that the user can interact with each program while it is running. A time-shared operating system allows multiple users to share computers simultaneously.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What problem we face in computer system without OS?",
+    "answer": "Poor resource management\nLack of User Interface\nNo File System\nNo Networking\nError handling",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Give some benefits of multithreaded programming?",
+    "answer": "A thread is also known as a lightweight process. The idea is to achieve parallelism by dividing a process into multiple threads. Threads within the same process run in shared memory space.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Briefly explain FCFS?",
+    "answer": "FCFS stands for First Come First served. In the FCFS scheduling algorithm, the job that arrived first in the ready queue is allocated to the CPU and then the job that came second and so on. FCFS is a non-preemptive scheduling algorithm as a process that holds the CPU until it either terminates or performs I/O. Thus, if a longer job has been assigned to the CPU then many shorter jobs after it will have to wait.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the RR scheduling algorithm?",
+    "answer": "A round-robin scheduling algorithm is used to schedule the process fairly for each job in a time slot or quantum and interrupting the job if it is not completed by then the job comes after the other job which is arrived in the quantum time makes these scheduling fairly.\n\nRound-robin is cyclic in nature, so starvation doesn’t occur\nRound-robin is a variant of first-come, first-served scheduling\nNo priority or special importance is given to any process or task\nRR scheduling is also known as Time slicing scheduling",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Enumerate the different RAID levels?",
+    "answer": "A redundant array of independent disks is a set of several physical disk drives that the operating system sees as a single logical unit. It played a significant role in narrowing the gap between increasingly fast processors and slow disk drives. RAID has different levels:\n\nLevel-0\nLevel-1\nLevel-2\nLevel-3\nLevel-4\nLevel-5\nLevel-6",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is Banker’s algorithm?",
+    "answer": "The banker’s algorithm is a resource allocation and deadlock avoidance algorithm that tests for safety by simulating the allocation for the predetermined maximum possible amounts of all resources, then makes an “s-state” check to test for possible activities, before deciding whether allocation should be allowed to continue.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "State the main difference between logical and physical address space?",
+    "answer": "Parameter\nLOGICAL ADDRESS\nPHYSICAL ADDRESS\nBasicLogical address is generated by the CPU.It is located in a memory unit.Address SpaceLogical Address Space is a set of all logical addresses generated by the CPU in reference to a program.Physical Address is a set of all physical addresses mapped to the corresponding logical addresses.VisibilityUsers can view the logical address of a program.Users can never view the physical address of the program.Generationgenerated by the CPU.Computed by MMU.AccessThe user can use the logical address to access the physical address.The user can indirectly access physical addresses but not directly.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "How does dynamic loading aid in better memory space utilization?",
+    "answer": "With dynamic loading, a routine is not loaded until it is called. This method is especially useful when large amounts of code are needed in order to handle infrequently occurring cases such as error routines.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are overlays?",
+    "answer": "The concept of overlays is that whenever a process is running it will not use the complete program at the same time, it will use only some part of it. Then overlay concept says that whatever part you required, you load it and once the part is done, then you just unload it, which means just pull it back and get the new part you required and run it. Formally, “The process of transferring a block of program code or other data into internal memory, replacing what is already stored”.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is fragmentation?",
+    "answer": "Processes are stored and removed from memory, which makes free memory space, which is too little to even consider utilizing by different processes. Suppose, that process is not ready to dispense to memory blocks since its little size and memory hinder consistently staying unused is called fragmentation. This kind of issue occurs during a dynamic memory allotment framework when free blocks are small, so it can't satisfy any request.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the basic function of paging?",
+    "answer": "Paging is a method or technique which is used for non-contiguous memory allocation. It is a fixed-size partitioning theme (scheme). In paging, both main memory and secondary memory are divided into equal fixed-size partitions. The partitions of the secondary memory area unit and the main memory area unit are known as pages and frames respectively. Paging is a memory management method accustomed fetch processes from the secondary memory into the main memory in the form of pages. in paging, each process is split into parts wherever the size of every part is the same as the page size. The size of the last half could also be but the page size. The pages of the process area unit hold on within the frames of main memory relying upon their accessibility",
+    "difficulty": "basic"
+  },
+  {
+    "question": "How does swapping result in better memory management?",
+    "answer": "Swapping is a simple memory/process management technique used by the operating system(os) to increase the utilization of the processor by moving some blocked processes from the main memory to the secondary memory thus forming a queue of the temporarily suspended processes and the execution continues with the newly arrived process. During regular intervals that are set by the operating system, processes can be copied from the main memory to a backing store and then copied back later. Swapping allows more processes to be run that can fit into memory at one time",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Write a name of classic synchronization problems?",
+    "answer": "Bounded-buffer\nReaders-writers\nDining philosophers\nSleeping barber",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the Direct Access Method?",
+    "answer": "The direct Access method is based on a disk model of a file, such that it is viewed as a numbered sequence of blocks or records. It allows arbitrary blocks to be read or written. Direct access is advantageous when accessing large amounts of information. Direct memory access (DMA) is a method that allows an input/output (I/O) device to send or receive data directly to or from the main memory, bypassing the CPU to speed up memory operations. The process is managed by a chip known as a DMA controller (DMAC).",
+    "difficulty": "basic"
+  },
+  {
+    "question": "When does thrashing occur?",
+    "answer": "Thrashing occurs when processes on the system frequently access pages, not available memory.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the best page size when designing an operating system?",
+    "answer": "The best paging size varies from system to system, so there is no single best when it comes to page size. There are different factors to consider in order to come up with a suitable page size, such as page table, paging time, and its effect on the overall efficiency of the operating system.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is multitasking?",
+    "answer": "Multitasking is a logical extension of a multiprogramming system that supports multiple programs to run concurrently. In multitasking, more than one task is executed at the same time. In this technique, the multiple tasks, also known as processes, share common processing resources such as a CPU.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is caching?",
+    "answer": "The cache is a smaller and faster memory that stores copies of the data from frequently used main memory locations. There are various different independent caches in a CPU, which store instructions and data. Cache memory is used to reduce the average time to access data from the Main memory.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is spooling?",
+    "answer": "Spooling refers to simultaneous peripheral operations online, spooling refers to putting jobs in a buffer, a special area in memory, or on a disk where a device can access them when it is ready. Spooling is useful because devices access data at different rates.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the functionality of an Assembler?",
+    "answer": "The Assembler is used to translate the program written in Assembly language into machine code. The source program is an input of an assembler that contains assembly language instructions. The output generated by the assembler is the object code or machine code understandable by the computer.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are interrupts?",
+    "answer": "The interrupts are a signal emitted by hardware or software when a process or an event needs immediate attention. It alerts the processor to a high-priority process requiring interruption of the current working process. In I/O devices one of the bus control lines is dedicated to this purpose and is called the Interrupt Service Routine (ISR).",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is GUI?",
+    "answer": "GUI is short for Graphical User Interface. It provides users with an interface wherein actions can be performed by interacting with icons and graphical symbols.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is preemptive multitasking?",
+    "answer": "Preemptive multitasking is a type of multitasking that allows computer programs to share operating systems (OS) and underlying hardware resources. It divides the overall operating and computing time between processes, and the switching of resources between different processes occurs through predefined criteria.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is a pipe and when is it used?",
+    "answer": "A Pipe is a technique used for inter-process communication. A pipe is a mechanism by which the output of one process is directed into the input of another process. Thus it provides a one-way flow of data between two related processes.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the advantages of semaphores?",
+    "answer": "They are machine-independent.\nEasy to implement.\nCorrectness is easy to determine.\nCan have many different critical sections with different semaphores.\nSemaphores acquire many resources simultaneously.\nNo waste of resources due to busy waiting.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is a bootstrap program in the OS?",
+    "answer": "Bootstrapping is the process of loading a set of instructions when a computer is first turned on or booted. During the startup process, diagnostic tests are performed, such as the power-on self-test (POST), which set or checks configurations for devices and implements routine testing for the connection of peripherals, hardware, and external memory devices. The bootloader or bootstrap program is then loaded to initialize the OS.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is IPC?",
+    "answer": "Inter-process communication (IPC) is a mechanism that allows processes to communicate with each other and synchronize their actions. The communication between these processes can be seen as a method of cooperation between them.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the different IPC mechanisms?",
+    "answer": "These are the methods in IPC:\n\nPipes (Same Process): This allows a flow of data in one direction only. Analogous to simplex systems (Keyboard). Data from the output is usually buffered until the input process receives it which must have a common origin.\nNamed Pipes (Different Processes): This is a pipe with a specific name it can be used in processes that don’t have a shared common process origin. E.g. FIFO where the details written to a pipe are first named.\nMessage Queuing: This allows messages to be passed between processes using either a single queue or several message queues. This is managed by the system kernel these messages are coordinated using an API.\nSemaphores: This is used in solving problems associated with synchronization and avoiding race conditions. These are integer values that are greater than or equal to 0.\nShared Memory: This allows the interchange of data through a defined area of memory. Semaphore values have to be obtained before data can get access to shared memory.\nSockets: This method is mostly used to communicate over a network between a client and a server. It allows for a standard connection which is computer and OS independent",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the difference between preemptive and non-preemptive scheduling?",
+    "answer": "In preemptive scheduling, the CPU is allocated to the processes for a limited time whereas, in Non-preemptive scheduling, the CPU is allocated to the process till it terminates or switches to waiting for the state. The executing process in preemptive scheduling is interrupted in the middle of execution when a higher priority one comes whereas, the executing process in non-preemptive scheduling is not interrupted in the middle of execution and waits till its execution. In Preemptive Scheduling, there is the overhead of switching the process from the ready state to the running state, vice-verse, and maintaining the ready queue. Whereas the case of non-preemptive scheduling has no overhead of switching the process from running state to ready state. In preemptive scheduling, if a high-priority process frequently arrives in the ready queue then the process with low priority has to wait for a long, and it may have to starve. On the other hand, in non-preemptive scheduling, if CPU is allocated to the process having a larger burst time then the processes with a small burst time may have to starve. Preemptive scheduling attains flexibility by allowing the critical processes to access the CPU as they arrive in the ready queue, no matter what process is executing currently. Non-preemptive scheduling is called rigid as even if a critical process enters the ready queue the process running CPU is not disturbed. Preemptive Scheduling has to maintain the integrity of shared data that’s why it is cost associative which is not the case with Non-preemptive Scheduling.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the zombie process?",
+    "answer": "A process that has finished the execution but still has an entry in the process table to report to its parent process is known as a zombie process. A child process always first becomes a zombie before being removed from the process table. The parent process reads the exit status of the child process which reaps off the child process entry from the process table.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are orphan processes?",
+    "answer": "A process whose parent process no more exists i.e. either finished or terminated without waiting for its child process to terminate is called an orphan process.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are starvation and aging in OS?",
+    "answer": "Starvation: Starvation is a resource management problem where a process does not get the resources it needs for a long time because the resources are being allocated to other processes.\nAging: Aging is a technique to avoid starvation in a scheduling system. It works by adding an aging factor to the priority of each request. The aging factor must increase the priority of the request as time passes and must ensure that a request will eventually be the highest priority request",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Write about monolithic kernel?",
+    "answer": "A Monolithic Kernel is another classification of Kernel. Like microkernel, this one also manages system resources between application and hardware, but user services and kernel services are implemented under the same address space. It increases the size of the kernel, thus increasing the size of an operating system as well. This kernel provides CPU scheduling, memory management, file management, and other operating system functions through system calls. As both services are implemented under the same address space, this makes operating system execution faster.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is Context Switching?",
+    "answer": "Switching of CPU to another process means saving the state of the old process and loading the saved state for the new process. In Context Switching the process is stored in the Process Control Block to serve the new process so that the old process can be resumed from the same part it was left.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the difference between the Operating system and kernel?",
+    "answer": "Operating System\nKernel\nOperating System is system software. I\nThe kernel is a core component of an operating system and serves as the main interface between the computer's physical hardware and the processes running on it.Operating System provides an interface between the user and the computer hardware.The kernel provides an interface between the application and hardware.Its main purpose is memory management, disk management, process management and task management.\nIt manages the system resources, including processor, memory and device drivers.Type of operating system includes single and multiuser OS, multiprocessor OS, real-time OS, Distributed OS.Type of kernel includes Monolithic and Microkernel.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is the difference between process and thread?",
+    "answer": "Process\nThread\nProcess means any program is in execution.Thread means a segment of a process.The process is less efficient in terms of communication.Thread is more efficient in terms of communication.The process is isolated.Threads share memory.The process is called heavyweight the process.Thread is called lightweight process.Process switching uses, another process interface in operating system.Thread switching does not require to call an operating system and cause an interrupt to the kernel.If one process is blocked then it will not affect the execution of other process The second, thread in the same task could not run, while one server thread is blocked.The process has its own Process Control Block, Stack and Address Space.Thread has Parents’ PCB, its own Thread Control Block and Stack and common Address space.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is PCB?",
+    "answer": "The process control block (PCB) is a block that is used to track the process’s execution status. A process control block (PCB) contains information about the process, i.e. registers, quantum, priority, etc. The process table is an array of PCBs, that means logically contains a PCB for all of the current processes in the system.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "When is a system in a safe state?",
+    "answer": "The set of dispatchable processes is in a safe state if there exists at least one temporal order in which all processes can be run to completion without resulting in a deadlock.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is Cycle Stealing?",
+    "answer": "cycle stealing is a method of accessing computer memory (RAM) or bus without interfering with the CPU. It is similar to direct memory access (DMA) for allowing I/O controllers to read or write RAM without CPU intervention.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are a Trap and Trapdoor?",
+    "answer": "A trap is a software interrupt, usually the result of an error condition, and is also a non-maskable interrupt and has the highest priority Trapdoor is a secret undocumented entry point into a program used to grant access without normal methods of access authentication.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Write a difference between program and process?",
+    "answer": "Program\nProcess\nProgram contains a set of instructions designed to complete a specific task.Process is an instance of an executing program.Program is a passive entity as it resides in the secondary memory.Process is an active entity as it is created during execution and loaded into the main memory.The program exists in a single place and continues to exist until it is deleted.Process exists for a limited span of time as it gets terminated after the completion of a task.A program is a static entity.The process is a dynamic entity.Program does not have any resource requirement, it only requires memory space for storing the instructions.Process has a high resource requirement, it needs resources like CPU, memory address, and I/O during its lifetime.The program does not have any control block. The process has its own control block called Process Control Block.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is a dispatcher?",
+    "answer": "The dispatcher is the module that gives process control over the CPU after it has been selected by the short-term scheduler. This function involves the following:\n\nSwitching context\nSwitching to user mode\nJumping to the proper location in the user program to restart that program",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Define the term dispatch latency?",
+    "answer": "Dispatch latency can be described as the amount of time it takes for a system to respond to a request for a process to begin operation. With a scheduler written specifically to honor application priorities, real-time applications can be developed with a bounded dispatch latency.",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What are the goals of CPU scheduling?",
+    "answer": "Max CPU utilization [Keep CPU as busy as possible]Fair allocation of CPU.\nMax throughput [Number of processes that complete their execution per time unit]\nMin turnaround time [Time taken by a process to finish execution]\nMin waiting time [Time a process waits in ready queue]\nMin response time [Time when a process produces the first response]",
+    "difficulty": "basic"
+  },
+  {
+    "question": "What is a critical- section?",
+    "answer": "When more than one processes access the same code segment that segment is known as the critical section. The critical section contains shared variables or resources which are needed to be synchronized to maintain the consistency of data variables. In simple terms, a critical section is a group of instructions/statements or regions of code that need to be executed atomically such as accessing a resource (file, input or output port, global data, etc.).",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Write the name of synchronization techniques?",
+    "answer": "Mutexes\nCondition variables\nSemaphores\nFile locks",
+    "difficulty": "basic"
+  },
+  {
+    "question": "Write a difference between a user-level thread and a kernel-level thread?",
+    "answer": "User-level thread\nKernel level thread\nUser threads are implemented by users.kernel threads are implemented by OS.OS doesn’t recognize user-level threads.Kernel threads are recognized by OS.Implementation of User threads is easy.Implementation of the perform kernel thread is complicated.Context switch time is less.Context switch time is more.Context switch requires no hardware support.Hardware support is needed.If one user-level thread performs a blocking operation then entire process will be blocked.If one kernel thread perform a the blocking operation then another thread can continue execution.User-level threads are designed as dependent threads.Kernel level threads are designed as independent threads.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "Write down the advantages of multithreading?",
+    "answer": "Some of the most important benefits of MT are:\n\nImproved throughput. Many concurrent compute operations and I/O requests within a single process.\nSimultaneous and fully symmetric use of multiple processors for computation and I/O.\nSuperior application responsiveness. If a request can be launched on its own thread, applications do not freeze or show the 'hourglass'. An entire application will not block or otherwise wait, pending the completion of another request.\nImproved server responsiveness. Large or complex requests or slow clients don't block other requests for service. The overall throughput of the server is much greater.\nMinimized system resource usage. Threads impose minimal impact on system resources. Threads require less overhead to create, maintain, and manage than a traditional process.\nProgram structure simplification. Threads can be used to simplify the structure of complex applications, such as server-class and multimedia applications. Simple routines can be written for each activity, making complex programs easier to design and code, and more adaptive to a wide variation in user demands.\nBetter communication. Thread synchronization functions can be used to provide enhanced process-to-process communication. In addition, sharing large amounts of data through separate threads of execution within the same address space provides extremely high-bandwidth, low-latency communication between separate tasks within an application",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "Difference between Multithreading and Multitasking?",
+    "answer": "Multi-threading\nMulti-tasking\nMultiple threads are executing at the same time at the same or different part of the program.Several programs are executed concurrently.CPU switches between multiple threads.CPU switches between multiple tasks and processes. It is the process of a lightweight part. It is a heavyweight process.It is a feature of the process. It is a feature of the OS.Multi-threading is sharing of computing resources among threads of a single process.Multitasking is sharing of computing resources(CPU, memory, devices, etc.) among processes.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "What are the drawbacks of semaphores?",
+    "answer": "Priority Inversion is a big limitation of semaphores.\nTheir use is not enforced but is by convention only.\nThe programmer has to keep track of all calls to wait and signal the semaphore.\nWith improper use, a process may block indefinitely. Such a situation is called Deadlock.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "What is Peterson's approach?",
+    "answer": "It is a concurrent programming algorithm. It is used to synchronize two processes that maintain the mutual exclusion for the shared resource. It uses two variables, a bool array flag of size 2 and an int variable turn to accomplish it.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "Define the term Bounded waiting?",
+    "answer": "A system is said to follow bounded waiting conditions if a process wants to enter into a critical section will enter in some finite time.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "What are the solutions to the critical section problem?",
+    "answer": "There are three solutions to the critical section problem:\n\nSoftware solutions\nHardware solutions\nSemaphores",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "What is a Banker's algorithm?",
+    "answer": "The banker’s algorithm is a resource allocation and deadlock avoidance algorithm that tests for safety by simulating the allocation for the predetermined maximum possible amounts of all resources, then makes an “s-state” check to test for possible activities, before deciding whether allocation should be allowed to continue.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "What is concurrency?",
+    "answer": "A state in which a process exists simultaneously with another process than those it is said to be concurrent.",
+    "difficulty": "intermediate"
+  },
+  {
+    "question": "Write a drawback of concurrency?",
+    "answer": "It is required to protect multiple applications from one another.\nIt is required to coordinate multiple applications through additional mechanisms.\nAdditional performance overheads and complexities in operating systems are required for switching among applications.\nSometimes running too many applications concurrently leads to severely degraded performance.",
+    "difficulty": "intermediate"
+  }
+]

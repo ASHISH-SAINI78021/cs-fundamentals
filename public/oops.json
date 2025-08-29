@@ -1,0 +1,152 @@
+[
+    {
+      "question": "What is Object-Oriented Programming (OOPs)?",
+      "answer": "Object-Oriented Programming is a programming paradigm based on the concept of 'objects,' which contain data and methods. Its main goal is to structure a program by modeling real-world entities, making code more modular and reusable.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is the main advantage of using OOPs?",
+      "answer": "The main advantage of OOPs is that it provides a structured approach to problem-solving. This leads to better code reusability through inheritance, easier maintenance due to encapsulation, and improved data security and organization.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "Explain the difference between a Class and an Object.",
+      "answer": "A Class is a blueprint or template for creating objects. It defines the properties (data) and behaviors (methods) that all objects of that class will have. An Object is a specific instance of a class, a concrete entity created from the blueprint. For example, 'Car' is a class, while a 'red Toyota' is an object.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What are the four pillars of OOPs?",
+      "answer": "The four fundamental pillars of OOPs are: Encapsulation, Abstraction, Inheritance, and Polymorphism.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is Encapsulation?",
+      "answer": "Encapsulation is the bundling of data and the methods that operate on that data into a single unit (a class). It also involves data hiding, where the internal state of an object is protected from direct external access, and can only be modified through public methods.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is Abstraction?",
+      "answer": "Abstraction is the process of hiding complex implementation details from the user and showing only the necessary and relevant information. It allows you to focus on what an object does rather than how it achieves its functionality.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is Inheritance?",
+      "answer": "Inheritance is a mechanism where a new class (subclass or derived class) is created from an existing class (superclass or base class). The subclass inherits all the properties and methods of the superclass, promoting code reuse.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is Polymorphism?",
+      "answer": "Polymorphism, which means 'many forms', is the ability of an object to take on many forms. It allows a single interface to be used for different underlying data types. The two main types are method overloading and method overriding.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What are Access Specifiers?",
+      "answer": "Access specifiers are keywords that set the accessibility of classes, methods, and variables. They control which parts of a program can access the members of a class. The common ones are Public, Private, and Protected.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is a Constructor?",
+      "answer": "A constructor is a special method in a class that is automatically called when an object of that class is created. Its main purpose is to initialize the object's instance variables.",
+      "difficulty": "basic"
+    },
+    {
+      "question": "What is a Destructor?",
+      "answer": "A destructor is a special method that is called automatically when an object is destroyed or goes out of scope. It is primarily used for cleaning up resources allocated by the object during its lifetime.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the difference between method overloading and method overriding?",
+      "answer": "Method overloading is a compile-time polymorphism feature where multiple methods in the same class have the same name but different parameters. Method overriding is a runtime polymorphism feature where a subclass provides a specific implementation for a method that is already defined in its superclass, with the same signature.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What are the different types of inheritance?",
+      "answer": "The main types of inheritance are Single, Multiple, Multilevel, Hierarchical, and Hybrid. Note that some languages like Java do not support multiple inheritance directly.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is an Abstract Class?",
+      "answer": "An abstract class is a class that cannot be instantiated on its own. It is designed to be inherited by subclasses and can contain both abstract methods (without a body) and concrete methods (with a body).",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is an Interface?",
+      "answer": "An interface is a blueprint of a class. It contains only abstract method declarations (and often constants) and no implementation. A class that implements an interface must provide an implementation for all the methods defined in that interface.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "How is an Abstract Class different from an Interface?",
+      "answer": "An abstract class can contain both abstract and concrete methods, while a traditional interface only contains abstract methods. A class can implement multiple interfaces but can only inherit from a single abstract class. An abstract class can have different access modifiers, while interface methods are implicitly public and abstract.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is a static method or variable?",
+      "answer": "A static method or variable belongs to the class itself, not to any specific object of the class. They can be accessed directly using the class name, without needing to create an instance of the class.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the purpose of the `super` keyword?",
+      "answer": "The `super` keyword is used in a subclass to refer to the superclass. It is most commonly used to call the superclass's constructor or to access a method of the superclass that has been overridden in the current subclass.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Explain the difference between Composition and Aggregation.",
+      "answer": "Both are 'has-a' relationships. In Aggregation, the contained object can exist independently of the container (e.g., a 'library has a book'). In Composition, the contained object cannot exist without the container object (e.g., a 'car has an engine'). Composition represents a stronger, more dependent relationship.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the 'this' keyword?",
+      "answer": "The 'this' keyword is a reference variable that refers to the current object. It is used to distinguish between instance variables and local variables if they have the same name, or to call constructors from other constructors within the same class.",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Explain the SOLID principles of OOPs.",
+      "answer": "SOLID is an acronym for five design principles intended to make software designs more understandable, flexible, and maintainable. They are: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Explain the Single Responsibility Principle (SRP).",
+      "answer": "The Single Responsibility Principle states that a class should have one, and only one, reason to change. This means a class should only have one responsibility or job, which helps to create loosely coupled and maintainable code.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Explain the Open/Closed Principle (OCP).",
+      "answer": "The Open/Closed Principle states that software entities should be 'open for extension, but closed for modification.' This means you should be able to add new functionality to a class by extending it without altering its existing source code.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What is the difference between a shallow copy and a deep copy?",
+      "answer": "A shallow copy creates a new object and copies the original's field values. If any fields are references to other objects, only the references are copied. A deep copy creates a new object and recursively copies all nested objects, making the new object completely independent of the original.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What is the purpose of a virtual function?",
+      "answer": "A virtual function is used to achieve runtime polymorphism. When a virtual function is called through a pointer or reference to a base class, the program determines at runtime which version of the function (base or derived) to execute based on the object's actual type.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What is the Singleton design pattern?",
+      "answer": "The Singleton pattern ensures that a class has only one instance and provides a global point of access to it. It is commonly used for logging, configuration managers, or database connections where only one instance is required throughout the application's lifecycle.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What is the Factory design pattern?",
+      "answer": "The Factory pattern provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. It encapsulates the object creation logic and decouples the client from the creation of specific objects.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Explain the Liskov Substitution Principle (LSP).",
+      "answer": "The Liskov Substitution Principle states that objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program. It ensures that a subclass is truly a subtype of its parent, maintaining behavioral consistency.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What is dynamic dispatch?",
+      "answer": "Dynamic dispatch is the mechanism by which a program determines which method to call at runtime rather than at compile time. It is a key feature of polymorphic behavior, where the correct method implementation is chosen based on the actual type of the object, not the reference type.",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "What is a Marker Interface?",
+      "answer": "A marker interface is an empty interface with no methods or fields. It serves to 'mark' a class, indicating that it has a special property or behavior that other classes might use. Examples include `Serializable` or `Cloneable` in Java.",
+      "difficulty": "advanced"
+    }
+  ]

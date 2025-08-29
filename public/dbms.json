@@ -1,0 +1,272 @@
+[
+  {
+    "question": "What is a Database Management System (DBMS)?",
+    "answer": "A Database Management System (DBMS) is software that is used to manage and organize databases. It provides an interface to interact with the data stored in a database. The DBMS is responsible for tasks such as storing, retrieving, and updating data, ensuring data integrity, security, and managing concurrency. Examples include MySQL, PostgreSQL, Oracle, and SQL Server.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are the advantages of using a DBMS?",
+    "answer": "The advantages of using a DBMS are:\nData Integrity: Ensures that the data is accurate and consistent.\nData Security: Provides controlled access to sensitive data by setting permissions for different users.\nEfficient Data Retrieval: Optimizes queries and indexing, allowing faster data retrieval.\nReduced Redundancy: Avoids duplicate data by enforcing normalization.\nBackup and Recovery: Offers automatic backup and recovery mechanisms.\nConcurrent Access: Allows multiple users to access the database at the same time without conflicts.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is the difference between DBMS and RDBMS?",
+    "answer": "DBMS (Database Management System): A system that allows users to create, store, modify, and delete data. It does not require a relational structure for data organization. Examples: Microsoft Access, XML databases.\nRDBMS (Relational Database Management System): A subset of DBMS that stores data in a structured format, using tables (relations), and supports relational operations like joins. It enforces data integrity through keys and supports SQL for querying. Examples: MySQL, Oracle, SQL Server.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are the different types of DBMS?",
+    "answer": "The four types of DBMS are:\nHierarchical DBMS: Data is organized in a tree-like structure with parent-child relationships. Example: IBM’s IMS.\nNetwork DBMS: Data is represented as a graph with many-to-many relationships. Example: Integrated Data Store (IDS).\nRelational DBMS (RDBMS): Data is organized in tables (relations) and managed through SQL. Example: MySQL, PostgreSQL.\nObject-Oriented DBMS: Data is stored as objects, like in object-oriented programming. Example: ObjectDB.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a relation in DBMS?",
+    "answer": "A relation in DBMS is a table that consists of rows and columns. Each row represents a record, and each column represents an attribute or property of the entity being described. Relations are defined by a schema, which specifies the attributes (columns) of the table.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a table in DBMS?",
+    "answer": "A table in DBMS is a collection of data organized in rows and columns. It is the primary structure for storing data in a relational database. Each row represents an entity (record), and each column represents an attribute of that entity.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are rows and columns in a DBMS?",
+    "answer": "Rows (Tuples): A row represents a single record or entity. Each row contains values for each attribute (column).\nColumns (Attributes): A column represents a property or characteristic of the entity. Each column has a data type, such as integer, string, etc.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are the primary components of a DBMS?",
+    "answer": "The primary components of a DBMS are:\nDatabase Engine: Responsible for storing, retrieving, and managing data.\nDatabase Schema: The structure that defines the organization of the database.\nQuery Processor: Interprets and executes SQL queries.\nTransaction Manager: Ensures the ACID properties of transactions.\nStorage Manager: Manages the physical storage of data.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a primary key? Explain with an example.",
+    "answer": "A Primary Key is a unique identifier for each record in a table. It ensures that no two records have the same value for the primary key field. It cannot contain NULL values. Example: In a STUDENT table, ROLL_NO could be the primary key because each student has a unique roll number.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a foreign key? Explain with an example.",
+    "answer": "A Foreign Key is an attribute in a table that links to the primary key in another table. It creates a relationship between two tables, ensuring referential integrity. Example: In a STUDENT table, the BRANCH_CODE could be a foreign key referencing the primary key BRANCH_CODE in the BRANCH table.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is normalization? Why is it important in DBMS?",
+    "answer": "Normalization is the process of organizing data in a way that reduces redundancy and dependency. It involves dividing large tables into smaller ones and defining relationships between them to ensure data integrity.\nImportance:\nEliminates redundant data.\nPrevents anomalies during data operations (insertion, update, deletion).\nImproves data integrity and consistency.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is denormalization? How does it differ from normalization?",
+    "answer": "Denormalization is the process of combining tables to improve query performance, often by introducing redundancy. While normalization minimizes redundancy, denormalization sacrifices some of it to improve speed for read-heavy operations.\nDifference:\nNormalization: Focuses on minimizing redundancy and improving data integrity.\nDenormalization: Adds redundancy for performance optimization in some cases.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a candidate key in DBMS?",
+    "answer": "A Candidate Key is a set of one or more attributes that can uniquely identify a tuple in a relation. A relation can have multiple candidate keys, and one of them is chosen as the primary key.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is the use of the SQL SELECT statement?",
+    "answer": "The SELECT statement is used to query data from one or more tables. It allows you to retrieve specific columns or all columns, optionally applying filters (WHERE), sorting (ORDER BY), and joining multiple tables.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a view in DBMS? How does it differ from a table?",
+    "answer": "A View is a virtual table created by querying one or more base tables. It does not store data physically but dynamically retrieves it when queried. Unlike a table, a view does not store its own data but presents data from other tables.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are the different types of relationships in DBMS?",
+    "answer": "The three main types of relationships in DBMS are:\nOne-to-One (1:1): A record in one table is associated with a single record in another table.\nOne-to-Many (1:M): A record in one table is associated with multiple records in another table.\nMany-to-Many (M:M): Multiple records in one table are associated with multiple records in another table.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "Explain the concept of a schema in DBMS.",
+    "answer": "A schema in DBMS is the structure that defines the organization of data in a database. It includes tables, views, relationships, and other elements. A schema defines the tables and their columns, along with the constraints, keys, and relationships.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are constraints in DBMS?",
+    "answer": "Constraints in DBMS are rules that limit the type of data that can be inserted into a table to ensure data integrity and consistency. Common types of constraints include: NOT NULL, PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, DEFAULT.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is the difference between DELETE and TRUNCATE in SQL?",
+    "answer": "DELETE: Deletes specific rows from a table based on a condition. It logs each row deletion and can be rolled back.\nTRUNCATE: Removes all rows from a table without logging individual row deletions. It cannot be rolled back and is faster than DELETE.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is an index in DBMS and how is it used?",
+    "answer": "An index is a data structure that improves the speed of data retrieval operations on a database table. It works like a table of contents in a book, allowing the database to quickly find the location of a record based on a column value.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is the role of the Database Administrator (DBA)?",
+    "answer": "A Database Administrator (DBA) is responsible for managing and overseeing the entire database environment. Their key responsibilities include:\nDatabase Design: Structuring the database for optimal storage and performance.\nBackup and Recovery: Ensuring regular backups and providing recovery solutions in case of failures.\nPerformance Tuning: Monitoring and optimizing the database's performance.\nSecurity Management: Managing user access, privileges, and enforcing security policies.\nData Integrity: Ensuring data consistency and integrity through constraints and checks.\nUpgrades and Patches: Keeping the database software up-to-date with patches and upgrades.\nTroubleshooting: Identifying and resolving database-related issues.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is an entity-relationship diagram (ERD)?",
+    "answer": "An Entity-Relationship Diagram (ERD) is a visual representation of the entities within a system and the relationships between those entities. It is used in database design to model the structure of data and how different pieces of data relate to each other.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a join in SQL? Name and explain different types of joins.",
+    "answer": "A JOIN in SQL is an operation that combines columns from two or more tables based on a related column between them. Joins are used to query data from multiple tables in a relational database.\nHere are the different types of joins in SQL:\n1. INNER JOIN: Returns only the rows where there is a match in both tables.\n2. LEFT JOIN (or LEFT OUTER JOIN): Returns all rows from the left table and the matching rows from the right table. If there is no match, NULL values will be returned for columns from the right table.\n3. RIGHT JOIN (or RIGHT OUTER JOIN): Returns all rows from the right table and the matching rows from the left table. If there is no match, NULL values will be returned for columns from the left table.\n4. FULL JOIN (or FULL OUTER JOIN): Returns all rows when there is a match in either the left or the right table. If there is no match, NULL values will be returned for the columns of the table without a match.\n5. CROSS JOIN: Returns the Cartesian product of two tables, i.e., every combination of rows from both tables.\n6. SELF JOIN: A SELF JOIN is a join where a table is joined with itself. It is used when we need to compare rows within the same table. To differentiate the two instances of the same table, aliases are used.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a subquery in SQL? Provide an example.",
+    "answer": "A subquery in SQL is a query embedded within another query. It is used to retrieve data that will be used in the outer query. Subqueries can be used in SELECT, INSERT, UPDATE, or DELETE statements.\nThere are two types of subqueries:\nSingle-row subquery: Returns a single value.\nMultiple-row subquery: Returns multiple values.\nExample of a subquery: To find the names of students who have a higher age than the average age:\nSELECT Name FROM Student\nWHERE Age > (SELECT AVG(Age) FROM Student);",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What are aggregate functions in SQL? Name a few examples.",
+    "answer": "Aggregate functions in SQL are functions that operate on a set of values (or a group of rows) and return a single result. They are often used in conjunction with the GROUP BY clause. Here are a few commonly used aggregate functions in SQL:\n1. COUNT(): Returns the number of rows or non-NULL values in a column.\n2. SUM(): Returns the sum of values in a numeric column.\n3. AVG(): Returns the average value of a numeric column.\n4. MAX(): Returns the maximum value in a column.\n5. MIN(): Returns the minimum value in a column.",
+    "difficulty": "Basic"
+  },
+  {
+    "question": "What is a transaction in DBMS? What are the properties of a transaction?",
+    "answer": "A transaction in DBMS is a sequence of one or more SQL operations executed as a single unit of work. A transaction ensures data integrity, consistency, and isolation, and it guarantees that the database reaches a valid state, regardless of errors or system failures.\nProperties of a transaction (ACID Properties):\nAtomicity: All operations within the transaction are completed successfully, or none are applied (i.e., the transaction is atomic).\nConsistency: The transaction brings the database from one valid state to another valid state.\nIsolation: The operations of one transaction are isolated from others; intermediate results are not visible to other transactions.\nDurability: Once a transaction is committed, its effects are permanent, even in the event of a system crash.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the ACID property in DBMS?",
+    "answer": "ACID stands for Atomicity, Consistency, Isolation, and Durability, which are the key properties that guarantee reliable transaction processing:\nAtomicity: All operations in a transaction are treated as a single unit. If one operation fails, the entire transaction fails and the database state remains unchanged.\nConsistency: Ensures the database starts and ends in a consistent state, with all rules and constraints enforced.\nIsolation: Transactions are executed independently, and the intermediate states of a transaction are invisible to other transactions.\nDurability: Once a transaction is committed, its changes are permanent, even if a system failure occurs.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "Explain the concept of a stored procedure in DBMS.",
+    "answer": "A stored procedure is a precompiled collection of one or more SQL statements stored in the database. Stored procedures allow users to execute a series of operations as a single unit, improving performance and reusability. They can accept input parameters, perform operations, and return results.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are triggers in DBMS? Provide an example.",
+    "answer": "A trigger is a special kind of stored procedure that automatically executes (or \"fires\") in response to certain events on a table, such as insertions, updates, or deletions. Triggers are used to enforce business rules, maintain consistency, or log changes.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the difference between UNION and UNION ALL in SQL?",
+    "answer": "UNION: Combines the result of two queries and removes duplicate rows.\nUNION ALL: Combines the result of two queries but does not remove duplicates, thus it is faster than UNION.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "Explain the concept of indexing in DBMS.",
+    "answer": "Indexing is a technique used to speed up the retrieval of records from a table by creating a data structure that allows for faster searching. An index provides a quick lookup of data based on the values of one or more columns.\nTypes of Indexes:\nSingle-column index: Created on one column.\nComposite index: Created on multiple columns.\nUnique index: Ensures that no two rows have the same values in the indexed columns.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is a normalization form? Explain different normalization forms.",
+    "answer": "Normalization is the process of organizing a database to minimize redundancy and dependency by splitting large tables into smaller, related ones. There are several normal forms (NF):\n1NF (First Normal Form): Ensures that each column contains atomic (indivisible) values, and each record is unique.\n2NF (Second Normal Form): Ensures that the table is in 1NF, and all non-key attributes are fully functionally dependent on the primary key.\n3NF (Third Normal Form): Ensures that the table is in 2NF, and no transitive dependencies exist between non-key attributes.\nBCNF (Boyce-Codd Normal Form): A stricter version of 3NF, which ensures that every determinant is a candidate key.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the difference between INNER JOIN and OUTER JOIN?",
+    "answer": "Aspect\t\t\t\t\tINNER JOIN\t\t\t\t\tOUTER JOIN\nResult Set\t\t\t\t\tReturns only matching rows from both tables.\t\t\t\t\tReturns all rows from one or both tables, with NULL where no match is found.\nTypes\t\t\t\t\tSingle type.\t\t\t\t\tThree types: LEFT, RIGHT, FULL.\nUse Case\t\t\t\t\tWhen you need only the intersecting data.\t\t\t\t\tWhen you need to preserve all data, even with mismatches.\nPerformance\t\t\t\t\tGenerally faster as it deals with fewer rows.\t\t\t\t\tCan be slower due to handling more rows and NULL values.\nReliability\t\t\t\t\tReliable for matching data across tables.\t\t\t\t\tReliable when you need to retain all data, but can introduce NULL-related issues.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is data redundancy in a database? How can it be reduced?",
+    "answer": "Data redundancy refers to the unnecessary repetition of data in a database. It can lead to inconsistencies, increased storage requirements, and maintenance challenges.\nReduction methods:\nNormalization: Splitting large tables into smaller ones to eliminate redundancy.\nEliminating duplicate data: Using constraints like UNIQUE and PRIMARY KEY to enforce data consistency.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is a deadlock in DBMS? How can it be prevented?",
+    "answer": "A deadlock occurs when two or more transactions are blocked because each transaction is waiting for the other to release resources. This results in a situation where none of the transactions can proceed.\nPrevention techniques:\nLock ordering: Ensuring that all transactions acquire locks in the same predefined order.\nTimeouts: Automatically rolling back transactions that have been waiting too long for resources.\nDeadlock detection: Periodically checking for deadlocks and aborting one of the transactions to break the cycle.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is a database cursor? How is it used?",
+    "answer": "A cursor in DBMS is a pointer to a result set of a query. It allows for row-by-row processing of query results, which is useful when dealing with large datasets.\nTypes of cursors:\nImplicit cursors: Automatically created by the DBMS for SELECT, INSERT, UPDATE, DELETE operations.\nExplicit cursors: Manually created by the programmer to process query results.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are the different types of database locks?",
+    "answer": "There are several types of locks in DBMS to ensure data consistency when multiple transactions are involved:\nShared Lock (S Lock): Allows multiple transactions to read a resource but prevents modification.\nExclusive Lock (X Lock): Prevents any other transaction from reading or modifying the locked resource.\nIntent Lock: Signals that a transaction intends to lock a resource.\nUpdate Lock (U Lock): Used when a transaction intends to update a resource.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the difference between a clustered and non-clustered index?",
+    "answer": "Clustered Index: Organizes the data in the table according to the index. There can only be one clustered index per table because the data rows can only be sorted one way.\nNon-clustered Index: Creates a separate structure from the table that holds pointers to the actual data rows. Multiple non-clustered indexes can be created on a table.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the importance of the COMMIT and ROLLBACK operations?",
+    "answer": "COMMIT: Saves all changes made during the current transaction to the database permanently.\nROLLBACK: Reverses all changes made during the current transaction, restoring the database to its previous state.\nBoth operations ensure the ACID properties of transactions: Atomicity and Durability.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the difference between a superkey and a candidate key?",
+    "answer": "Superkey: A set of one or more attributes that can uniquely identify a row in a table. It may contain unnecessary attributes.\nCandidate Key: A minimal superkey that uniquely identifies a row, with no redundant attributes. A table can have multiple candidate keys, and one is chosen as the Primary Key.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are the different types of constraints in DBMS? Give examples.",
+    "answer": "Constraints in DBMS are rules applied to the data in a database to ensure its accuracy and integrity. The most common types of constraints are:\nNOT NULL: Ensures that a column cannot have NULL values. Example: Name VARCHAR(50) NOT NULL;\nPRIMARY KEY: Uniquely identifies each record in a table. It ensures that no duplicate rows exist and that no NULL values are allowed. Example: ID INT PRIMARY KEY;\nFOREIGN KEY: Ensures referential integrity between two tables by linking a column in one table to the primary key in another table. Example: BranchCode INT FOREIGN KEY REFERENCES Branch(BranchCode);\nUNIQUE: Ensures that all values in a column are distinct. Unlike the primary key, it allows NULL values. Example: Email VARCHAR(100) UNIQUE;\nCHECK: Ensures that values in a column satisfy a specific condition. Example: Age INT CHECK (Age >= 18);\nDEFAULT: Assigns a default value to a column if no value is provided during insertion. Example: Status VARCHAR(10) DEFAULT 'Active';",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "Explain the difference between a primary key and a unique key.",
+    "answer": "Primary Key:\nUniquely identifies each record in a table.\nCannot contain NULL values.\nA table can have only one primary key.\nUnique Key:\nEnsures that all values in a column (or a set of columns) are unique across all rows.\nCan contain NULL values (unlike a primary key).\nA table can have multiple unique keys.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is referential integrity in DBMS?",
+    "answer": "Referential Integrity ensures that relationships between tables are maintained correctly. It requires that the foreign key in one table must match a primary key or a unique key in another table (or be NULL). This ensures that data consistency is maintained, and there are no orphan records in the database.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "How does DBMS handle concurrency control?",
+    "answer": "Concurrency control ensures that database transactions are executed in a way that prevents conflicts, such as data inconsistency, when multiple transactions are executed simultaneously. DBMS uses the following techniques:\nLocking: Transactions acquire locks (shared or exclusive) on the data to prevent other transactions from modifying it while one transaction is in progress. Types of Locks: Shared locks (S-lock) and exclusive locks (X-lock).\nTimestamp Ordering: Assigns a unique timestamp to each transaction and uses these timestamps to determine the order in which transactions should be executed.\nOptimistic Concurrency Control: Transactions are executed without locking data, but before committing, the system checks whether there were conflicts with other transactions.\nTwo-Phase Locking: Involves two phases—growing (acquiring locks) and shrinking (releasing locks)—to avoid deadlocks and ensure serializability.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are the advantages of using foreign keys in DBMS?",
+    "answer": "Enforcing Data Integrity: Ensures that the value of a foreign key matches a valid primary key or unique key, maintaining consistency.\nReferential Integrity: Prevents orphaned records in the database by enforcing valid relationships between tables.\nEasy Data Maintenance: Helps with cascading updates and deletions, meaning changes in the referenced table can automatically propagate to the referencing table (if configured with ON UPDATE CASCADE or ON DELETE CASCADE).\nImproved Query Efficiency: With foreign keys, database queries that join related tables are more efficient and meaningful.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is a transaction log in DBMS?",
+    "answer": "A transaction log is a record that keeps track of all transactions executed on a database. It ensures that changes made by transactions are saved, and in case of a system failure, the log can be used to recover the database to its last consistent state. The transaction log contains:\nThe details of each transaction (e.g., start, commit, rollback).\nInformation about data modifications (insertions, updates, deletions).\nDetails about the data before and after the change.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is a materialized view in DBMS?",
+    "answer": "A materialized view is a database object that contains the results of a query. Unlike a regular view, which is a virtual table (it doesn’t store data), a materialized view stores data physically, improving query performance by precomputing and storing results.\nUse Case: Materialized views are commonly used for performance optimization in data warehousing and reporting systems, where the same data is frequently queried.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are the differences between an ER diagram and a relational schema?",
+    "answer": "Entity-Relationship Diagram (ERD):\nA conceptual blueprint that models entities, relationships, and attributes of the database. It visually represents the structure of the database.\nUsed in the database design phase to understand how data entities relate to each other.\nRelational Schema:\nA logical schema that defines the structure of a relational database, including tables, columns, relationships, and constraints.\nRepresents how data is physically organized in tables with constraints such as primary keys, foreign keys, and data types.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What is the purpose of the GROUP BY clause in SQL?",
+    "answer": "The GROUP BY clause is used in SQL to group rows that have the same values in specified columns into summary rows, often with aggregate functions like COUNT, SUM, AVG, MIN, or MAX. It is typically used to organize data for reporting or analysis.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are stored functions in DBMS?",
+    "answer": "A stored function is a set of SQL statements that can be executed in the database. It accepts input parameters, performs some logic, and returns a value. Stored functions are similar to stored procedures but differ in that they must return a value.",
+    "difficulty": "Intermediate"
+  },
+  {
+    "question": "What are the various types of normalization techniques? Explain with examples.",
+    "answer": "Normalization is the process of organizing data in a database to eliminate redundancy and improve data integrity. The primary goal is to minimize the chances of anomalies when performing operations like insertions, deletions, and updates. There are several levels or normal forms in normalization:\n1. First Normal Form (1NF): Ensures that the data in the table is atomic, meaning each column contains indivisible values (no multi-valued attributes).\n2. Second Normal Form (2NF): 2NF is achieved when the table is in 1NF and all non-key attributes are fully dependent on the primary key.\n3. Third Normal Form (3NF): A table is in 3NF if it is in 2NF and there is no transitive dependency (non-key attributes depend on other non-key attributes).\n4. Boyce-Codd Normal Form (BCNF): A stricter version of 3NF where every determinant is a candidate key.",
+    "difficulty": "Advanced"
+  },
+  {
+    "question": "What are the different phases of the DBMS query processing cycle?",
+    "answer": "The DBMS query processing cycle consists of several phases that transform the high-level query (SQL) into executable actions:\nParsing: The SQL query is parsed to check its syntax and semantics. The DBMS ensures that the query is valid according to the SQL syntax and the database schema.\nTranslation: The query is translated into an internal form, such as a relational algebra expression or an execution plan.\nOptimization: The DBMS optimizes the query to determine the most efficient execution plan, considering factors like indexes, joins, and available resources.\nExecution: The optimized query plan is executed by the query processor, which accesses the data from the database and returns the results.",
+    "difficulty": "Advanced"
+  },
+  {
+    "question": "What are the different types of backups in DBMS?",
+    "answer": "There are several types of backups in DBMS:\nFull Backup: A full backup copies the entire database, including all data and the database structure. It is the most comprehensive but can take up a lot of storage and time.\nIncremental Backup: An incremental backup only copies the data that has changed since the last backup (either full or incremental). This saves space and time but requires the restoration of the full backup and all incremental backups.\nDifferential Backup: A differential backup copies all changes made since the last full backup. It’s faster than a full backup and simpler to restore than incremental backups.\nTransaction Log Backup: A transaction log backup copies the transaction log, which records all transactions performed on the database. This allows for point-in-time recovery.",
+    "difficulty": "Advanced"
+  },
+  {
+    "question": "What is the use of the \"WITH CHECK OPTION\" in SQL views?",
+    "answer": "The \"WITH CHECK OPTION\" is used when creating a view in SQL to ensure that any insert or update operation on the view must adhere to the conditions defined in the view’s WHERE clause. If the inserted or updated data violates these conditions, the operation will be rejected.",
+    "difficulty": "Advanced"
+  }
+]
